@@ -153,6 +153,6 @@ If this component were part of a production design system, potential enhancement
 ## AI Usage
 
 AI tools were used as a general development aid (e.g. validating edge cases and improving test coverage).
-All component API design, architectural decisions, and implementation were written and refined manually.
+All component API design, architectural decisions, and implementation were authored and refined manually.
 
 No proprietary code, confidential information, or internal systems were shared or used during development.
