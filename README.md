@@ -49,7 +49,7 @@ Example usage:
 
 - `placeholder?: string`
 - `disabled?: boolean`
-- ariaLabel?: string
+- `ariaLabel?: string`
 
   Accessibility label when a visible label is not provided.
 
@@ -57,9 +57,7 @@ Example usage:
 
 ### Single-Component, Co-located Logic
 
-The autocomplete behaviour (filtering, focus handling, keyboard navigation, selection, dropdown visibility) is tightly coupled to the input element. For clarity and readability, this logic is intentionally `co-located within a single component` rather than split into multiple hooks or abstractions.
-
-This avoids unnecessary indirection and keeps state transitions easy to follow.
+The autocomplete behaviour (filtering, focus handling, keyboard navigation, selection, dropdown visibility) is tightly coupled to the input element. For clarity and readability, this logic is intentionally `co-located within a single component` rather than split into multiple hooks or abstractions. This avoids unnecessary indirection and keeps state transitions easy to follow.
 
 ### Controlled State & Explicit UI State
 
@@ -68,11 +66,11 @@ The component manages explicit UI state such as:
 - Input value
 - Filtered options
 - Dropdown open/closed state
-- Highlighted option index (for keyboard navigation)
+- Highlighted option index
 
 ## Async Options & Data Ownership
 
-The component is designed to work cleanly with `asynchronously loaded options`, while remaining agnostic of how data is fetched.
+The component is designed to work cleanly with `asynchronously loaded options`, while remaining agnostic to how data is fetched.
 
 Design principles:
 
@@ -99,7 +97,7 @@ The component is integrated with React Hook Form using Controller, allowing it t
 A small demo wrapper is included to show:
 
 - Typed RHF integration
-- Value updates and submission
+- Submission
 - Error handling via RHF form state
 
 ### Styling Notes
